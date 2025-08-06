@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content='width=device-width, initial-scale=1.0'>
+  <title>For You</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الصفحة الأولى -->
+  <div class="first-page" id="firstPage">
+    <div class="click-text" onclick="startLove()">Click here, love</div>
+  </div>
+
+  <!-- الصفحة الثانية -->
+  <div class="second-page hidden" id="secondPage">
+    <div class="music-bar">
+      <div class="song-info">
+      <div class="top-bar">
+  <div class="song-info">
+    <div class="song-title">Keep On Loving You</div>
+    <div class="artist-name">Cigarettes After Sex</div>
+  </div>
+
+  <div class="controls">
+    <button onclick="rewind()">⏮</button>
+    <button onclick="togglePlay()" id="playBtn">&#9654;</button>
+    <button onclick="forward()">⏭</button>
+  </div>
+</div>
+
+<div class="progress-container">
+  <span id="time-left">0:00</span>
+  <input type="range" id="progress" value="0">
+</div>
+
+    <div class="love-message">
+      <!-- اكتب رسالتك هنا -->
+      <p>
+       I don’t always know how to say what I feel.  
+    But music helps me say what my silence hides.  
+    I made this for you not because I had to,  
+    but because I wanted to remind you that you’re loved, deeply, and always. 
+      </p>
+    </div>
+
+  <div id="volume-indicator">🔊</div>
+  <audio id="audio" src="https://dl.dropboxusercontent.com/scl/fi/9tdrxnsctxsldj9mzg4ot/Keep-On-Loving-You-Cigarettes-After-Sex-MP3_160K.mp3?rlkey=88puhj51rwtnymi5zmcuwt409&st=rtgmanv3"></audio>
+  <script src="script.js"></script>
+      </div>
+    </div>
+
+     <div class="long-message">
+  <p>
+    Hmm, I wonder… are you reading this message before the others? <br>
+    Or did mine come after theirs? Well, doesn’t matter. <br>
+    Happy Birthday, my love. <br>
+    I really wished I could be there today to celebrate with you, but it seems life had other plans. <br>
+    But that’s okay, the important thing is that I didn’t miss your special day. I would never miss it. <br>
+    Nothing could ever stop me from wishing you a happy birthday. Even when we weren’t talking, even when we were apart, I still wished you. <br>
+    So you think I’d miss it now? Not a chance. <br>
+    Do you remember this exact day last year? <br>
+    I didn’t think we’d ever come back to each other, didn’t think I’d be yours again on your next birthday. <br>
+    I wonder how things will be a year from now. <br>
+    Will we still be together? Who knows? But I don’t want us to ever be apart again. <br>
+    I want to be with you on every birthday, until you turn a hundred. That’s what I truly wish for, to always be by your side. <br>
+    I hope this year brings you so much happiness, love, and success. <br>
+    Because who’s going to be in their senior year this year? Youuuu! lol. <br>
+    And of course, your year better be filled with me too. Me and only me. Not even your friends. <br>
+    Yes, I’m selfish. I want you all to myself. <br>
+    Anyway… I love you. Enjoy your day, baby. <br>
+    Even though I know you probably won’t fully enjoy it because I’m not there, but that’s okay. <br>
+    When I come back, I’ll flood you with kisses… and maybe something else too?
+  </p>
+</div>
+
+</body>
+</html>

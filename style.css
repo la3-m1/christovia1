@@ -1,0 +1,197 @@
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(-45deg, #fbcfe8, #c084fc, #f9a8d4, #a5b4fc);
+  background-size: 400% 400%;
+  animation: wave 15s ease infinite;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-top: 0px;
+}
+
+@keyframes wave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.first-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.second-page {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.click-text {
+  font-size: 2.5em;
+  color: #5b21b6;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.click-text::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #5b21b6;
+  transition: width 0.3s ease;
+}
+
+.click-text:hover::after {
+  width: 100%;
+}
+
+.music-bar {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px 30px;
+  width: 90%;
+  max-width: 700px;
+  margin-inline: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;  /* ← هنا نخلي مسافة من فوق */
+}
+
+.second-page .music-bar {
+  margin-bottom: 50px; /* عشان ما تلمس الرسالة */
+}
+
+.song-info {
+  text-align: left;
+}
+
+.song-title {
+  font-size: 1em;
+  font-weight: 500;
+  color: #9333ea;
+}
+
+.artist-name {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #6b21a8;
+}
+
+.controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.controls button {
+  font-size: 1em;
+  background: rgba(255, 255, 255, 0.2);  /* شفافية */
+  border: none;
+  border-radius: 50%;
+  padding: 0.8em;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  color: white; /* لون الأيقونات */
+  backdrop-filter: blur(5px); /* نعومة */
+}
+
+.controls button:hover {
+  background: rgba(255, 255, 255, 0.35); /* شفافية أكبر عند اللمس */
+  transform: scale(1.1);
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+#progress {
+  width: 100%;
+  accent-color: #a855f7;
+}
+
+#time-left {
+  font-size: 0.9em;
+  color: #6b21a8;
+  min-width: 50px;
+  text-align: right;
+}
+
+.love-message {
+  margin-top: 40px;
+  max-width: 800px;
+  background: rgba(255, 255, 255, 0.349);
+  padding: 20px;
+  border-radius: 20px;
+  color: rgb(135, 6, 209);
+  font-size: 1.1em;
+  text-align: center;
+  backdrop-filter: blur(5px);
+}
+
+#volume-indicator {
+  position: fixed;
+  bottom: 30px;
+  right: 40px;
+  font-size: 1.5em;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+#playBtn {
+  color: white;
+  background: transparent;
+  border: none;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.secondPage {
+  width: 100%;
+  display: block;  /* ← لا تستخدم flex أو grid هنا */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.long-message {
+  margin-top: 10px;
+  padding: 30px;
+  max-width: 700px;
+  margin-inline: auto;
+  color: white;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+  border-radius: 10px;
+  font-size: 1.1em;
+  line-height: 1.7;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
